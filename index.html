@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My First Webpage</title>
+
+        <meta charset="UTF-8">
+        <meta name="author" content="Majonggg">
+    </head>
+    <body>
+        <form name="checkout" action="checkout.html" onsubmit="return validateForm();">
+        <label for="user">Name:</label>
+        <input type="text" name="user" id="user" required>
+        <br><br>
+
+        <label for="cookie">cookie:</label>
+        <input type="number" name="cookie" id="cookie" required min="0" max="100">
+        
+        <br><br>
+
+        <label for="dutchmill">dutchmill:</label>
+        <input type="number" name="dutchmill" id="dutchmill" required min="0" max="100">
+        
+        <br><br>
+
+        <label for="payment">Payment:</label>
+        <input type="number" name="payment" id="payment" required min="0">
+        
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+
+        <script src="script.js"></script>
+
+    </body>
+</html>
